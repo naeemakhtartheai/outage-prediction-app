@@ -1,9 +1,8 @@
-streamlit
-pandas
-numpy<2
+streamlit>=1.48
+pandas>=2.0,<3
+numpy>=2.0,<2.5
 scikit-learn==1.4.2
-matplotlib
-seaborn
-prophet
+plotly>=5.20
+prophet>=1.1.5
 openpyxl
 joblib
